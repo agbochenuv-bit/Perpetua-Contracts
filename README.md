@@ -508,3 +508,6 @@ Migrating from the pre-rewrite contract? See [docs/MIGRATION.md](docs/MIGRATION.
 
 <!-- handsoff-issue-639 -->
 - #639: security(provenance): guard narrowing integer cast at tools/provenance/src/lib.rs:656 against truncation
+
+<!-- handsoff-issue-640 -->
+- #640: fix(provenance): replace infallible unwrap at tools/provenance/src/lib.rs:741 with typed error handling
