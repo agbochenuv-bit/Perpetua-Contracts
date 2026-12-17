@@ -505,3 +505,6 @@ Migrating from the pre-rewrite contract? See [docs/MIGRATION.md](docs/MIGRATION.
 
 <!-- handsoff-issue-8 -->
 - #8: [Stream State] Discrepancy between StreamStatus::Cancelled vs StreamStatus::Depleted state transitions
+
+<!-- handsoff-issue-639 -->
+- #639: security(provenance): guard narrowing integer cast at tools/provenance/src/lib.rs:656 against truncation
